@@ -28,5 +28,3 @@
 ## 7. Auto Scaling Self-Healing
 ![Self Healing](images/08-asg-self-healing.png)
 
-## Clean-Up Confirmation
-- [ ] All AWS resources deleted.
